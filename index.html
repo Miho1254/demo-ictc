@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Khám phá MacBook Air và MacBook Pro tại Macroom. Xem màu máy, cấu hình và so sánh ba mẫu MacBook trong bộ sưu tập demo.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <title>Macroom — Bộ sưu tập MacBook</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="dau-trang">
+  <a class="skip" href="#noi-dung">Đến nội dung chính</a>
+  <header>
+    <div class="shell header-row">
+      <a href="#dau-trang" class="brand" aria-label="Macroom, đầu trang"><span class="brand-mark" aria-hidden="true"></span>Macroom</a>
+      <nav aria-label="Điều hướng chính">
+        <a href="#noi-dung">Tổng quan</a><a href="#bo-suu-tap">Bộ sưu tập</a><a href="#so-sanh">So sánh</a>
+      </nav>
+      <a class="guide-link" href="#chon-may"><span class="book-icon" aria-hidden="true"></span> Hướng dẫn chọn</a>
+    </div>
+  </header>
+  <main class="shell" id="noi-dung">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="orbit" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <div class="chip-tag"><span class="chip-icon" aria-hidden="true"></span> APPLE M5</div>
+        <h1 id="hero-heading">MacBook Air<span>.</span></h1>
+        <p class="hero-line">Nhẹ như không.</p>
+        <p class="intro">Chip M5 trong thiết kế nhôm mỏng nhẹ.<br>Cho những ý tưởng luôn theo bạn.</p>
+        <a class="button" href="#bo-suu-tap">Khám phá bộ sưu tập</a>
+      </div>
+      <figure class="hero-art">
+        <img src="assets/macbook-air-hero.webp" width="1500" height="718" alt="Hai chiếc MacBook Air màu xanh da trời mở hé, nhìn nghiêng từ hai phía" fetchpriority="high">
+        <figcaption><span class="blue-swatch"></span>Xanh da trời</figcaption>
+      </figure>
+    </section>
+
+    <section class="collection" id="bo-suu-tap" aria-labelledby="collection-heading">
+      <div class="section-label">BỘ SƯU TẬP</div>
+      <div class="collection-head">
+        <h2 id="collection-heading">Chọn MacBook của bạn.</h2>
+        <fieldset class="filters">
+          <legend class="sr-only">Lọc theo dòng MacBook</legend>
+          <input type="radio" id="all" name="family" checked><label for="all">Tất cả</label>
+          <input type="radio" id="air" name="family"><label for="air">MacBook Air</label>
+          <input type="radio" id="pro" name="family"><label for="pro">MacBook Pro</label>
+        </fieldset>
+      </div>
+      <div class="products">
+        <article class="product air blue">
+          <div class="product-cover">
+            <div class="product-meta"><span class="chip-name">M5</span><span class="finish"><i></i>Xanh da trời</span></div>
+            <img src="assets/air-13.webp" width="568" height="349" alt="MacBook Air 13 inch xanh da trời nhìn từ phía trước">
+          </div>
+          <div class="product-info"><h3>MacBook Air 13″</h3><p>16 GB bộ nhớ · SSD 512 GB</p>
+            <div class="price">Từ 29.999.000 ₫</div>
+            <details><summary>Chi tiết cấu hình</summary><p>Màn hình Liquid Retina 13,6 inch. Thiết kế không quạt, gọn nhẹ cho những ngày di chuyển.</p></details>
+          </div>
+        </article>
+        <article class="product air sand">
+          <div class="product-cover">
+            <div class="product-meta"><span class="chip-name">M5</span><span class="finish"><i></i>Ánh sao</span></div>
+            <img src="assets/air-15.webp" width="702" height="430" alt="MacBook Air 15 inch màu ánh sao nhìn từ phía trước">
+          </div>
+          <div class="product-info"><h3>MacBook Air 15″</h3><p>16 GB bộ nhớ · SSD 512 GB</p>
+            <div class="price">Từ 34.999.000 ₫</div>
+            <details><summary>Chi tiết cấu hình</summary><p>Màn hình Liquid Retina 15,3 inch cho thêm không gian đặt tài liệu và bảng tính cạnh nhau.</p></details>
+          </div>
+        </article>
+        <article class="product pro graphite">
+          <div class="product-cover">
+            <div class="product-meta"><span class="chip-name">M4 Pro</span><span class="finish"><i></i>Đen không gian</span></div>
+            <img src="assets/pro-14.webp" width="647" height="394" alt="MacBook Pro 14 inch màu đen không gian nhìn từ phía trước">
+          </div>
+          <div class="product-info"><h3>MacBook Pro 14″</h3><p>24 GB bộ nhớ · SSD 512 GB</p>
+            <div class="price">Từ 49.999.000 ₫</div>
+            <details><summary>Chi tiết cấu hình</summary><p>Màn hình Liquid Retina XDR 14,2 inch, cổng HDMI và khe thẻ SDXC cho công việc hình ảnh.</p></details>
+          </div>
+        </article>
+      </div>
+      <p class="demo-note">Giá minh họa cho bản demo.</p>
+    </section>
+
+    <section class="comparison" id="so-sanh" aria-labelledby="compare-heading">
+      <h2 id="compare-heading">So sánh nhanh.</h2>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Bảng so sánh MacBook, cuộn ngang trên màn hình nhỏ">
+        <table>
+          <thead><tr><td></td><th scope="col">Air 13″</th><th scope="col">Air 15″</th><th scope="col">Pro 14″</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Chip Apple</th><td>M5</td><td>M5</td><td>M4 Pro</td></tr>
+            <tr><th scope="row">Màn hình</th><td>13,6″ Liquid Retina</td><td>15,3″ Liquid Retina</td><td>14,2″ Liquid Retina XDR</td></tr>
+            <tr><th scope="row">Bộ nhớ thống nhất</th><td>16 GB</td><td>16 GB</td><td>24 GB</td></tr>
+            <tr><th scope="row">Lưu trữ SSD</th><td>512 GB</td><td>512 GB</td><td>512 GB</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section class="guide" id="chon-may" aria-labelledby="guide-heading">
+      <h2 id="guide-heading">Hướng dẫn chọn.</h2>
+      <div>
+        <details><summary>Nên chọn Air 13″ hay Air 15″?</summary><p>Chọn Air 13″ nếu bạn thường mang máy đi học hoặc đi làm. Air 15″ có cùng chip M5 và thêm diện tích hiển thị khi bạn mở hai cửa sổ cạnh nhau.</p></details>
+        <details><summary>Khi nào nên chọn MacBook Pro?</summary><p>Nếu bạn thường dựng video, xử lý ảnh HDR hoặc cần đọc thẻ nhớ máy ảnh ngay trên máy, hãy xem mẫu Pro 14″ với màn hình Liquid Retina XDR và khe thẻ SDXC.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer><div class="shell"><a href="#dau-trang" class="brand"><span class="brand-mark" aria-hidden="true"></span>Macroom</a><p>Showcase MacBook · Bản demo độc lập</p></div></footer>
+</body>
+</html>
